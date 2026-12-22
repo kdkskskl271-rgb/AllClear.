@@ -1,0 +1,21 @@
+{
+ "subtitle.allclear.scream": "Scream",
+ "subtitle.allclear.growl": "Growl",
+ "subtitle.allclear.clicks": "Clicks",
+ "subtitle.allclear.breath": "Breath",
+ "subtitle.allclear.heartbeat": "Heartbeat",
+ "subtitle.allclear.alarm": "Alarm",
+ "subtitle.allclear.siren": "Siren",
+ "subtitle.allclear.glitch": "Glitch",
+ "subtitle.allclear.boom": "Boom",
+ "subtitle.allclear.error": "Error",
+ "subtitle.allclear.rec_test": "Recorded voice",
+ "subtitle.allclear.rec_operator": "Recorded voice",
+ "subtitle.allclear.rec_mimic": "Recorded voice",
+ "subtitle.allclear.rec_count": "Recorded voice",
+ "entity.allclear.announcer": "The Announcer",
+ "key.categories.allclear": "ALL CLEAR",
+ "key.allclear.emergency": "Emergency horror shutdown",
+ "key.allclear.computer": "Open ALL CLEAR computer",
+ "key.allclear.settings": "ALL CLEAR settings"
+}

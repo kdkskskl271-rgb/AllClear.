@@ -1,0 +1,128 @@
+{
+ "scream": {
+  "subtitle": "subtitle.allclear.scream",
+  "sounds": [
+   {
+    "name": "allclear:scream",
+    "stream": false
+   }
+  ]
+ },
+ "growl": {
+  "subtitle": "subtitle.allclear.growl",
+  "sounds": [
+   {
+    "name": "allclear:growl",
+    "stream": false
+   }
+  ]
+ },
+ "clicks": {
+  "subtitle": "subtitle.allclear.clicks",
+  "sounds": [
+   {
+    "name": "allclear:clicks",
+    "stream": false
+   }
+  ]
+ },
+ "breath": {
+  "subtitle": "subtitle.allclear.breath",
+  "sounds": [
+   {
+    "name": "allclear:breath",
+    "stream": false
+   }
+  ]
+ },
+ "heartbeat": {
+  "subtitle": "subtitle.allclear.heartbeat",
+  "sounds": [
+   {
+    "name": "allclear:heartbeat",
+    "stream": false
+   }
+  ]
+ },
+ "alarm": {
+  "subtitle": "subtitle.allclear.alarm",
+  "sounds": [
+   {
+    "name": "allclear:alarm",
+    "stream": false
+   }
+  ]
+ },
+ "siren": {
+  "subtitle": "subtitle.allclear.siren",
+  "sounds": [
+   {
+    "name": "allclear:siren",
+    "stream": false
+   }
+  ]
+ },
+ "glitch": {
+  "subtitle": "subtitle.allclear.glitch",
+  "sounds": [
+   {
+    "name": "allclear:glitch",
+    "stream": false
+   }
+  ]
+ },
+ "boom": {
+  "subtitle": "subtitle.allclear.boom",
+  "sounds": [
+   {
+    "name": "allclear:boom",
+    "stream": false
+   }
+  ]
+ },
+ "error": {
+  "subtitle": "subtitle.allclear.error",
+  "sounds": [
+   {
+    "name": "allclear:error",
+    "stream": false
+   }
+  ]
+ },
+ "rec_test": {
+  "subtitle": "subtitle.allclear.rec_test",
+  "sounds": [
+   {
+    "name": "allclear:rec_test",
+    "stream": true
+   }
+  ]
+ },
+ "rec_operator": {
+  "subtitle": "subtitle.allclear.rec_operator",
+  "sounds": [
+   {
+    "name": "allclear:rec_operator",
+    "stream": true
+   }
+  ]
+ },
+ "rec_mimic": {
+  "subtitle": "subtitle.allclear.rec_mimic",
+  "sounds": [
+   {
+    "name": "allclear:rec_mimic",
+    "stream": true
+   }
+  ]
+ },
+ "rec_count": {
+  "subtitle": "subtitle.allclear.rec_count",
+  "sounds": [
+   {
+    "name": "allclear:rec_count",
+    "stream": true
+   }
+  ]
+ }
+}
